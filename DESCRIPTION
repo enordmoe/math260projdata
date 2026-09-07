@@ -1,7 +1,7 @@
 Package: math260projdata
 Type: Package
 Title: Datasets for Applied Statistics Poster Projects
-Version: 1.1.1
+Version: 1.1.2
 Authors@R: person("Eric", "Nordmoe", email = "Eric.Nordmoe@kzoo.edu",
     role = c("aut", "cre"))
 Description: Twenty-three cleaned datasets for introductory applied statistics

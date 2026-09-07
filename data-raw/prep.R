@@ -3,7 +3,15 @@
 raw <- function(f) file.path("raw", f)
 outdir <- "math260projdata/data"
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
+mark_utf8 <- function(d) {
+  for (cn in names(d)) {
+    if (is.character(d[[cn]])) Encoding(d[[cn]]) <- "UTF-8"
+    if (is.factor(d[[cn]])) Encoding(levels(d[[cn]])) <- "UTF-8"
+  }
+  d
+}
 put <- function(obj, name) {
+  obj <- mark_utf8(obj)   # declare UTF-8 so installs do not emit locale warnings
   assign(name, obj)
   save(list = name, file = file.path(outdir, paste0(name, ".rda")), compress = "xz")
   cat(sprintf("%-22s %5d rows  %2d cols\n", name, nrow(obj), ncol(obj)))

@@ -1,3 +1,9 @@
+# math260projdata 1.1.2
+
+* All character columns and factor levels are now explicitly declared
+  UTF-8, eliminating the harmless but noisy encoding warnings some users
+  saw during installation. No data values changed.
+
 # math260projdata 1.1.1
 
 * coasters: two impossible 902 m heights (data-entry errors in the source)
