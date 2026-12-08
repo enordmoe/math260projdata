@@ -27,6 +27,9 @@ per astronaut by summing mission hours and EVA hours and keeping
 selection-level fields from the first record. Career totals are as of
 July 2019.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (essentially every astronaut through 2019), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 Corlett, Stavnichuk, and Komarova (2020), \emph{Life Sciences in Space
 Research}; via the TidyTuesday archive (2020-07-14),

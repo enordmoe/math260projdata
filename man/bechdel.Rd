@@ -28,6 +28,9 @@ Films with missing box-office information were removed. Dollar figures are
 inflation-adjusted to 2013 by the original source. A natural question: do
 films that pass the test earn less, or are they simply given smaller budgets?
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} It has only 3 quantitative variables, all measuring money, fewer than the project's recommended mix. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 FiveThirtyEight, \emph{The Dollar-And-Cents Case Against Hollywood's Exclusion
 of Women} (data from BechdelTest.com and The-Numbers.com),

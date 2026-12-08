@@ -28,6 +28,9 @@ Each row is a distinct menu configuration, so the same base drink appears in
 several sizes and milk choices; treat rows as menu items, not independent
 random draws, and consider filtering to one size for some analyses.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (every drink on the Starbucks menu), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 Official Starbucks nutrition information, compiled by PythonCoderUnicorn;
 TidyTuesday archive (2021-12-21),

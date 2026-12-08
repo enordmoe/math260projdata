@@ -26,6 +26,9 @@ A handful of laureates appear more than once because they won more than one
 prize; these are separate awards, not repeated measures of one response.
 \code{prize_share} is stored as the denominator: 1 means an unshared prize.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (every Nobel Prize award through 2016), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. It has only 2 quantitative variables, fewer than the project's recommended mix. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 Nobel Foundation via Kaggle, TidyTuesday archive (2019-05-14),
 \url{https://github.com/rfordatascience/tidytuesday}. Data retrieved July 2026.

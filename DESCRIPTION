@@ -1,18 +1,24 @@
 Package: math260projdata
 Type: Package
 Title: Datasets for Applied Statistics Poster Projects
-Version: 1.1.2
+Version: 2.0.0
 Authors@R: person("Eric", "Nordmoe", email = "Eric.Nordmoe@kzoo.edu",
     role = c("aut", "cre"))
-Description: Twenty-three cleaned datasets for introductory applied statistics
+Description: Forty-three cleaned datasets for introductory applied statistics
     projects. Each dataset contains at least three categorical and three
-    quantitative variables and at least 100 independent cases, suitable for
-    descriptive analysis, confidence intervals, hypothesis tests, and
-    regression at the introductory level. Data were extracted from public
-    online sources (FiveThirtyEight, the TidyTuesday archive, Our World in
-    Data, the CORGIS project, NASA, the World Happiness Report, and others),
-    then cleaned and restructured for classroom use. See each dataset's help
-    page for variable definitions, source attribution, and cleaning notes.
+    quantitative variables and at least 100 cases, suitable for descriptive
+    analysis, confidence intervals, hypothesis tests, and regression at the
+    introductory level. Version 2.0.0 adds twenty datasets built for inference:
+    national probability samples (General Social Survey, PISA, Youth Risk
+    Behavior Survey, American Community Survey, U.S. births), randomized
+    experiments (Project STAR, National Supported Work, and three clinical or
+    school trials), random samples from large administrative files, and
+    complete seasons of sports and natural processes. Data were extracted from
+    public online sources (FiveThirtyEight, the TidyTuesday archive, Our World in
+    Data, the CORGIS project, NASA, NORC, the OECD, the CDC, Retrosheet,
+    nflverse, and others), then cleaned and restructured for classroom use. See
+    each dataset's help page for variable definitions, study design, source
+    attribution, and cleaning notes.
 License: CC BY 4.0
 Encoding: UTF-8
 LazyData: true

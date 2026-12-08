@@ -34,6 +34,9 @@ larger group to generalize to; randomization tests of association are the
 natural inference here. \code{winner_share} exceeds 99 in uncontested races.
 Data retrieved July 2026.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (all 435 U.S. House districts), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 MIT Election Data + Science Lab, U.S. House 1976--2022, via the TidyTuesday
 archive (2023-11-07), \url{https://github.com/rfordatascience/tidytuesday}.

@@ -26,6 +26,9 @@ removed, keeping the first listing, and color variants with fully identical
 specifications were collapsed to a single row. Prices were scraped in Saudi riyals and
 converted at a fixed rate of 0.27 USD per SAR.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (the full IKEA Saudi Arabia furniture catalog), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 IKEA website via Kaggle (h. alrashidi), TidyTuesday archive (2020-11-03),
 \url{https://github.com/rfordatascience/tidytuesday}. Data retrieved July 2026.

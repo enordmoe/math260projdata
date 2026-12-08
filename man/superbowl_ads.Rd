@@ -29,6 +29,9 @@ several orders of magnitude, and virality is driven by factors beyond content
 coding -- a good setting for discussing lurking variables. This is the
 smallest dataset in the package (n = 228).
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} It has only 3 quantitative variables, fewer than the project's recommended mix. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 FiveThirtyEight and superbowl-ads.com, via the TidyTuesday archive
 (2021-03-02), \url{https://github.com/rfordatascience/tidytuesday}. Data retrieved July 2026.
