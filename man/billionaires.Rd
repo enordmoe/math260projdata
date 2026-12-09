@@ -28,8 +28,12 @@ The source covers the 1996, 2001, and 2014 lists; only 2014 was kept so each
 person appears once. Ages and founding years recorded as 0 or -1 were set to
 \code{NA}. Net worth is severely right-skewed.
 }
-\section{Use in projects}{
-\strong{Descriptive use recommended.} This dataset is a complete population (everyone on the 2014 Forbes billionaires list), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+\section{Inference with population data}{
+This dataset contains a whole population (everyone on the 2014 Forbes billionaires list), not a random sample from a larger one. Its summary statistics are the exact values for that population, so there is no sampling error to measure.
+
+Inference still makes sense if you ask a slightly different question: \emph{could the difference or relationship we see be explained by chance alone?} A hypothesis test answers that by comparing the observed result with what we would expect if the group labels were assigned at random, which is exactly what a randomization test in StatKey simulates (\code{t.test()} and \code{prop.test()} give similar answers). A small p-value says the pattern is too large to be a coincidence; it does not say the pattern holds in some larger population.
+
+Confidence intervals are harder to interpret, because there is no larger population whose parameter they could capture. If you report one, explain what you are treating as the underlying process that produced these data, or rely on the hypothesis test and the descriptive statistics instead.
 }
 \source{
 Forbes World's Billionaires with Peterson Institute for International

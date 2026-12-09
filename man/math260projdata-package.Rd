@@ -12,9 +12,9 @@ use; each help page documents the variables, the source, and every cleaning
 step.
 }
 \details{
-\strong{Best for inference.} These come from random samples, randomized
-experiments, or ongoing processes, so confidence intervals and hypothesis
-tests have a clear meaning. Each help page has a \emph{Design} section
+\strong{Samples, experiments, and processes.} These come from random samples,
+randomized experiments, or ongoing processes, so both confidence intervals
+and hypothesis tests have a clear meaning. Each help page has a \emph{Design} section
 explaining how the data were collected and what conclusions they support.
 
 \emph{Random samples} (results generalize to a population):
@@ -34,6 +34,8 @@ explaining how the data were collected and what conclusions they support.
   \code{spotify_songs} \tab Spotify audio features (song) \cr
   \code{board_games} \tab BoardGameGeek ratings (game) \cr
   \code{video_games} \tab video game sales by region (game) \cr
+  \code{meteorites} \tab NASA meteorite landings (meteorite) \cr
+  \code{olympians} \tab Olympic athletes 1960-2016 (athlete) \cr
 }
 \emph{Randomized experiments} (support cause-and-effect conclusions):
 \tabular{ll}{
@@ -53,9 +55,13 @@ explaining how the data were collected and what conclusions they support.
   \code{coasters} \tab roller coaster specs (coaster) \cr
 }
 
-\strong{Descriptive use recommended.} These are complete populations, or
-have few quantitative variables; their help pages explain why under
-\emph{Use in projects}. They suit descriptive and regression posters.
+\strong{Complete populations and collections.} These contain a whole
+population or a complete list rather than a random sample, so their
+summaries are exact and there is no sampling error. Inference still works if
+you ask whether an observed difference or relationship could be explained by
+chance alone, which is what a randomization test checks. Confidence intervals
+are harder to interpret here. Each help page explains this under
+\emph{Inference with population data}.
 \tabular{ll}{
   \code{astronauts} \tab astronauts of the world (person) \cr
   \code{bechdel} \tab Bechdel test and movie finances (film) \cr
@@ -67,9 +73,7 @@ have few quantitative variables; their help pages explain why under
   \code{hollywood} \tab movie budgets and grosses (film) \cr
   \code{house_2022} \tab 2022 US House results (district) \cr
   \code{ikea} \tab IKEA furniture catalog (product) \cr
-  \code{meteorites} \tab NASA meteorite landings (meteorite) \cr
   \code{nobel} \tab Nobel laureates 1901-2016 (award) \cr
-  \code{olympians} \tab Olympic athletes 1960-2016 (athlete) \cr
   \code{starbucks} \tab Starbucks drink nutrition (menu item) \cr
   \code{superbowl_ads} \tab Super Bowl commercials (ad) \cr
   \code{volcanoes} \tab Smithsonian volcano database (volcano) \cr

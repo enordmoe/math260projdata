@@ -31,8 +31,12 @@ lost; the result over-represents larger, well-known schools. Salary figures
 are self-reported to PayScale, a voluntary-response mechanism worth
 discussing when interpreting results.
 }
-\section{Use in projects}{
-\strong{Descriptive use recommended.} This dataset is not a sample: it contains every college that appears in both the tuition and the salary lists, a self-selected group rather than a random one, so confidence intervals and tests do not measure sampling error. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+\section{Inference with population data}{
+This dataset is not a random sample: it contains every college that appears in both the tuition and the salary lists. Its summary statistics describe this group exactly, and it is not clear what larger population the group represents.
+
+Inference still makes sense if you ask a slightly different question: \emph{could the difference or relationship we see be explained by chance alone?} A hypothesis test answers that by comparing the observed result with what we would expect if the group labels were assigned at random, which is exactly what a randomization test in StatKey simulates (\code{t.test()} and \code{prop.test()} give similar answers). A small p-value says the pattern is too large to be a coincidence; it does not say the pattern holds in some larger population.
+
+Confidence intervals are harder to interpret, because there is no larger population whose parameter they could capture. If you report one, explain what you are treating as the underlying process that produced these data, or rely on the hypothesis test and the descriptive statistics instead.
 }
 \source{
 Chronicle of Higher Education and PayScale, via the TidyTuesday archive

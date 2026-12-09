@@ -29,9 +29,6 @@ exactly (0, 0), or years outside 1800--2013 were removed before sampling
 collapsed into seven broad groups. Mass is extremely right-skewed; a log
 transformation is natural.
 }
-\section{Use in projects}{
-\strong{Descriptive use recommended.} It has only 3 quantitative variables, fewer than the project's recommended mix. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
-}
 \source{
 NASA Open Data Portal (Meteoritical Society), via the TidyTuesday archive
 (2019-06-11), \url{https://github.com/rfordatascience/tidytuesday}. Data retrieved July 2026.

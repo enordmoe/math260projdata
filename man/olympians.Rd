@@ -29,9 +29,6 @@ row (the athlete's first listed event) was kept per athlete before drawing a
 simple random sample of 2,500 (seed 260). Games before 1960 and rows with
 missing age, height, or weight were excluded.
 }
-\section{Use in projects}{
-\strong{Descriptive use recommended.} It has only 3 quantitative variables, fewer than the project's recommended mix. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
-}
 \source{
 Kaggle 120 Years of Olympic History (rgriffin, scraped from
 sports-reference.com), via the TidyTuesday archive (2024-08-06),

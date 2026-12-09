@@ -19,9 +19,11 @@ species-specific hawk measurements removed; chart-inconsistent pumpkin
 measurements and miscoded STAR ages set to `NA`; multi-state tornadoes
 counted once; duplicate chess games and hotel bookings removed.
 
-Existing datasets: no data values changed. Seventeen help pages gain a
-**Use in projects** section flagging them for descriptive use, because
-they are complete populations or have few quantitative variables. The
+Existing datasets: no data values changed. Fifteen help pages for
+complete populations or complete lists gain an **Inference with population
+data** section: hypothesis tests are framed as asking whether an observed
+difference could be explained by chance alone (as in a randomization test),
+with guidance on why confidence intervals are harder to interpret. The
 package overview (`?math260projdata`) and README now group all 43 datasets
 by study design.
 
