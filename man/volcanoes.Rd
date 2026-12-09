@@ -37,6 +37,9 @@ extremely right-skewed. This is a census of known Holocene volcanoes, not a
 sample; randomization tests assess association strength rather than
 generalization. Data retrieved July 2026.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (essentially every known Holocene volcano), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 Smithsonian Institution Global Volcanism Program, via the TidyTuesday archive
 (2020-05-12), \url{https://github.com/rfordatascience/tidytuesday}.

@@ -29,6 +29,9 @@ internationally. Dollar figures are nominal, so
 comparisons across decades mix inflation with real change; comparing within a
 period or adding year to a model are good discussion points.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} It has only 3 quantitative variables, all measuring money, fewer than the project's recommended mix. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 The-Numbers.com via the TidyTuesday archive (2018-10-23),
 \url{https://github.com/rfordatascience/tidytuesday}. Data retrieved July 2026.

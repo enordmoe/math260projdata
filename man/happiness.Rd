@@ -30,6 +30,9 @@ samples, 2020--2022 waves. UN region variables were merged in by ISO code;
 they are \code{NA} for Kosovo, which lacks an ISO code; Taiwan, unassigned
 in the UN source, was coded Asia / Eastern Asia.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (essentially every country surveyed in the World Happiness Report), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 World Happiness Report 2023 (Helliwell et al., Sustainable Development
 Solutions Network), \url{https://worldhappiness.report}; regions from

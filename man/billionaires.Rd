@@ -28,6 +28,9 @@ The source covers the 1996, 2001, and 2014 lists; only 2014 was kept so each
 person appears once. Ages and founding years recorded as 0 or -1 were set to
 \code{NA}. Net worth is severely right-skewed.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (everyone on the 2014 Forbes billionaires list), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 Forbes World's Billionaires with Peterson Institute for International
 Economics additions, via the CORGIS Datasets Project

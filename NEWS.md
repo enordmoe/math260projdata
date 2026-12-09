@@ -1,3 +1,30 @@
+# math260projdata 2.0.0
+
+Twenty new datasets chosen for inference, each with at least four
+quantitative and three categorical variables. Every new help page has a
+**Design** section (how the data were sampled or randomized, and what
+conclusions they support) and **Suggested questions**.
+
+* Random samples: `gss2024`, `pisa_usa`, `yrbs`, `acs2012`, `births2014`,
+  `nyc_flights`, `hotel_bookings`, `lending_club`, `tornadoes`,
+  `chess_games`, `pumpkins`.
+* Randomized experiments: `job_training`, `class_size`, `licorice_trial`,
+  `help_trial`, `word_club`.
+* Ongoing processes: `field_goals` (NFL 2024), `mlb_games` (MLB 2025),
+  `himalaya`, `hawks`.
+
+Cleaning highlights: GSS and PISA missing-value codes converted to `NA`;
+sentinel zeros recoded in `himalaya` and `pumpkins`; impossible
+species-specific hawk measurements removed; chart-inconsistent pumpkin
+measurements and miscoded STAR ages set to `NA`; multi-state tornadoes
+counted once; duplicate chess games and hotel bookings removed.
+
+Existing datasets: no data values changed. Seventeen help pages gain a
+**Use in projects** section flagging them for descriptive use, because
+they are complete populations or have few quantitative variables. The
+package overview (`?math260projdata`) and README now group all 43 datasets
+by study design.
+
 # math260projdata 1.1.2
 
 * All character columns and factor levels are now explicitly declared

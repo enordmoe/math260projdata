@@ -31,6 +31,9 @@ lost; the result over-represents larger, well-known schools. Salary figures
 are self-reported to PayScale, a voluntary-response mechanism worth
 discussing when interpreting results.
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is not a sample: it contains every college that appears in both the tuition and the salary lists, a self-selected group rather than a random one, so confidence intervals and tests do not measure sampling error. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 Chronicle of Higher Education and PayScale, via the TidyTuesday archive
 (2020-03-10), \url{https://github.com/rfordatascience/tidytuesday}. Data retrieved July 2026.

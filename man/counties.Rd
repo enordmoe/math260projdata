@@ -34,6 +34,9 @@ Census definitions and \code{metro_size} from 2020 population. The source
 codes missing values as -1; these were recoded to \code{NA} (a few counties
 in \code{homeownership}, \code{median_home_value}, and \code{commute_time}).
 }
+\section{Use in projects}{
+\strong{Descriptive use recommended.} This dataset is a complete population (every U.S. county), not a sample. Summaries and graphs describe it exactly, so there is no sampling error for a confidence interval or test to measure. Use it for descriptive and regression posters; inference is meaningful only if you treat the data as a sample from a broader process, and you should explain that choice. For an inference-focused project, consider a dataset whose help page includes a \emph{Design} section describing a random sample or randomized experiment (see \code{?math260projdata}).
+}
 \source{
 US Census Bureau QuickFacts, via the CORGIS Datasets Project
 (\url{https://corgis-edu.github.io/corgis/csv/county_demographics/}). Data retrieved July 2026.
