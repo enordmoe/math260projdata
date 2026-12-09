@@ -33,10 +33,10 @@ gf_boxplot(income ~ college_degree, data = gss2024)
 t.test(income ~ college_degree, data = gss2024)
 ```
 
-## Best for inference
+## Samples, experiments, and processes
 
 These datasets come from random samples, randomized experiments, or ongoing
-processes, so confidence intervals and hypothesis tests have a clear meaning.
+processes, so both confidence intervals and hypothesis tests have a clear meaning.
 Each new help page has a **Design** section explaining how the data were
 collected and what conclusions they support, plus **Suggested questions**.
 
@@ -59,6 +59,8 @@ collected and what conclusions they support, plus **Suggested questions**.
 | `spotify_songs` | song | 2,000 | music |
 | `board_games` | board game | 2,000 | gaming |
 | `video_games` | video game | 2,500 | gaming & sales |
+| `meteorites` | meteorite | 1,500 | earth science |
+| `olympians` | Olympic athlete | 2,500 | sports |
 
 ### Randomized experiments (support cause-and-effect conclusions)
 
@@ -81,11 +83,15 @@ collected and what conclusions they support, plus **Suggested questions**.
 | `coffee` | graded coffee lot | 1,337 | food & global trade |
 | `coasters` | roller coaster | 1,207 | engineering |
 
-## Descriptive use recommended
+## Complete populations and collections
 
-These are complete populations (so there is no sampling error to measure) or
-have few quantitative variables. Their help pages explain why under **Use in
-projects**. They work well for descriptive and regression posters.
+These contain a whole population or a complete list rather than a random
+sample, so their summaries are exact and there is no sampling error. Inference
+still works if students ask whether an observed difference or relationship
+could be explained by chance alone, which is what a randomization test checks.
+Confidence intervals are harder to interpret, because there is no larger
+population for them to estimate. Each help page explains this under
+**Inference with population data**.
 
 | Dataset | One row is a... | n | Topic |
 |---|---|---|---|
@@ -99,9 +105,7 @@ projects**. They work well for descriptive and regression posters.
 | `hollywood` | film | 3,206 | movie economics |
 | `house_2022` | congressional district | 435 | civics & elections |
 | `ikea` | furniture product | 2,746 | design & pricing |
-| `meteorites` | meteorite | 1,500 | earth science |
 | `nobel` | prize award | 911 | history of science |
-| `olympians` | Olympic athlete | 2,500 | sports |
 | `starbucks` | menu item | 1,147 | nutrition |
 | `superbowl_ads` | commercial | 228 | media & advertising |
 | `volcanoes` | volcano | 958 | earth science |
